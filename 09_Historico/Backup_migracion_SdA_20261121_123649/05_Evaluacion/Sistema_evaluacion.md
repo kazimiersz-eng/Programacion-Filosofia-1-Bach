@@ -1,0 +1,1 @@
+E1+E6 longitudinal; E2-E4 cuaderno lógico; E5 mecanización; E7 transferencia; E8 dictamen filosófico. Sin nota por actividad.

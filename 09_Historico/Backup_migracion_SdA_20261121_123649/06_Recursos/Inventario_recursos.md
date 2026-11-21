@@ -1,0 +1,1 @@
+R01_Wason; R02_Ficha_formalizacion; R03_Tablas_validez; R04_Deduccion; R08_calculadora_logica; R09_Autodiagnostico; R10_Dictamen.

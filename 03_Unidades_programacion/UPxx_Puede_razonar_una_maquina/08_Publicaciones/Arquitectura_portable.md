@@ -1,0 +1,1 @@
+Documento maestro > sesiones > recursos. La plataforma publica, no define contenidos.

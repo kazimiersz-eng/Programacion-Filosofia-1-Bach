@@ -1,0 +1,1 @@
+DECIDIDAS: hilo conceptual, Wason como cápsula temporal, NAND ampliación, no catálogo de falacias. PENDIENTES: decreto, notación conectores, criterio 3.4.

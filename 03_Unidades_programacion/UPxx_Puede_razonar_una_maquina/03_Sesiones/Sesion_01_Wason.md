@@ -1,0 +1,1 @@
+Sesion completa: planteamiento Wason, respuesta individual, conservación de respuestas, no corrección definitiva.

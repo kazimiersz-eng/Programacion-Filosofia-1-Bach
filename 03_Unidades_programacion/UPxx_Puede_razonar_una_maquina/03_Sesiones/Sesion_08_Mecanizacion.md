@@ -1,0 +1,1 @@
+Uso de calculadora lógica. Relación fórmula-valores-circuito. NAND como ampliación.

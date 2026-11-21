@@ -1,0 +1,1 @@
+Justificación, secuencia, evaluación, evidencias y defensa de la coherencia interna de la SdA.

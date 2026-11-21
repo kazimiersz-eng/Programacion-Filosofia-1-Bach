@@ -1,0 +1,1 @@
+Verdad vs validez. Contraejemplos. Diagnóstico de inferencias.

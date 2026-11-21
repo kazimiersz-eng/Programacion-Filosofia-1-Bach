@@ -1,0 +1,59 @@
+﻿INVENTARIO TRAS LA MIGRACION
+[CARPETA] \00_Gestion
+[CARPETA] \01_Documento_maestro
+[CARPETA] \02_Curriculo
+[CARPETA] \03_Sesiones
+[CARPETA] \04_Recursos
+[CARPETA] \05_Evaluacion
+[CARPETA] \06_Alumno
+[CARPETA] \07_Version_oposicion
+[CARPETA] \08_Publicaciones
+[CARPETA] \09_Historico
+[ARCHIVO] \README.md | 96 bytes
+[ARCHIVO] \00_Gestion\Inventario_migracion.txt | 33 bytes
+[ARCHIVO] \00_Gestion\Registro_decisiones.md | 158 bytes
+[ARCHIVO] \01_Documento_maestro\Documento_maestro.docx | 36830 bytes
+[ARCHIVO] \01_Documento_maestro\Documento_maestro.md | 319 bytes
+[ARCHIVO] \01_Documento_maestro\Matriz_sesiones.docx | 36857 bytes
+[ARCHIVO] \01_Documento_maestro\Matriz_sesiones.md | 313 bytes
+[ARCHIVO] \01_Documento_maestro\Plantilla_sesion.docx | 36747 bytes
+[ARCHIVO] \01_Documento_maestro\Plantilla_sesion.md | 199 bytes
+[ARCHIVO] \02_Curriculo\.gitkeep | 0 bytes
+[ARCHIVO] \03_Sesiones\S01_Razonamos_tan_bien_como_creemos 1.docx | 47665 bytes
+[ARCHIVO] \03_Sesiones\Sesion_01_Wason.md | 115 bytes
+[ARCHIVO] \03_Sesiones\Sesion_04_Validez.md | 63 bytes
+[ARCHIVO] \03_Sesiones\Sesion_08_Mecanizacion.md | 87 bytes
+[ARCHIVO] \03_Sesiones\Sesión 1 completa en Markdown.md | 21342 bytes
+[CARPETA] \04_Recursos\R01_Wason
+[CARPETA] \04_Recursos\R02_Formalizacion
+[CARPETA] \04_Recursos\R03_Tablas_verdad
+[CARPETA] \04_Recursos\R04_Validez
+[CARPETA] \04_Recursos\R05_Deduccion_natural
+[CARPETA] \04_Recursos\R06_Mecanizacion
+[CARPETA] \04_Recursos\R07_Falacias_sesgos
+[CARPETA] \04_Recursos\R08_Transferencia
+[CARPETA] \04_Recursos\R09_Dictamen_final
+[ARCHIVO] \04_Recursos\Inventario_recursos.md | 129 bytes
+[ARCHIVO] \04_Recursos\R01_Wason\.gitkeep | 0 bytes
+[ARCHIVO] \04_Recursos\R02_Formalizacion\.gitkeep | 0 bytes
+[ARCHIVO] \04_Recursos\R03_Tablas_verdad\.gitkeep | 0 bytes
+[ARCHIVO] \04_Recursos\R04_Validez\.gitkeep | 0 bytes
+[ARCHIVO] \04_Recursos\R05_Deduccion_natural\.gitkeep | 0 bytes
+[CARPETA] \04_Recursos\R06_Mecanizacion\Calculadora_logica
+[ARCHIVO] \04_Recursos\R06_Mecanizacion\Calculadora_logica\.gitkeep | 0 bytes
+[ARCHIVO] \04_Recursos\R07_Falacias_sesgos\.gitkeep | 0 bytes
+[ARCHIVO] \04_Recursos\R08_Transferencia\.gitkeep | 0 bytes
+[ARCHIVO] \04_Recursos\R09_Dictamen_final\.gitkeep | 0 bytes
+[ARCHIVO] \05_Evaluacion\Sistema_evaluacion.md | 128 bytes
+[ARCHIVO] \06_Alumno\.gitkeep | 0 bytes
+[ARCHIVO] \07_Version_oposicion\Version_oposicion.md | 96 bytes
+[CARPETA] \08_Publicaciones\eXeLearning
+[CARPETA] \08_Publicaciones\Moodle
+[CARPETA] \08_Publicaciones\PDF
+[CARPETA] \08_Publicaciones\Web
+[ARCHIVO] \08_Publicaciones\Arquitectura_portable.md | 85 bytes
+[ARCHIVO] \08_Publicaciones\eXeLearning\.gitkeep | 0 bytes
+[ARCHIVO] \08_Publicaciones\Moodle\.gitkeep | 0 bytes
+[ARCHIVO] \08_Publicaciones\PDF\.gitkeep | 0 bytes
+[ARCHIVO] \08_Publicaciones\Web\.gitkeep | 0 bytes
+[ARCHIVO] \09_Historico\Documento_rescate_original.md | 30752 bytes

@@ -1,0 +1,1 @@
+Proyecto maestro portable de la SdA ¿Puede razonar una máquina?. Fuente canónica consolidada.
