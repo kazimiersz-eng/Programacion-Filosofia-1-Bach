@@ -1,150 +1,159 @@
-# Modelo provisional de evaluación anual
+# Modelo de evaluación anual
 
 **Materia:** Filosofía, 1.º de Bachillerato  
-**Curso de referencia:** 2026-2027  
-**Estado:** PROVISIONAL. Define la arquitectura; no fija todavía porcentajes ni conversión numérica definitiva.
+**Curso:** 2026-2027  
+**Estado:** PROVISIONAL FUERTE  
 
-## 1. Principio general
+## 1. Estructura recurrente por evaluación
 
-La evaluación combinará pruebas escritas individuales, proyectos y producciones aplicadas, y evidencias formativas o de proceso. Ninguna categoría sustituye por sí sola a las demás.
+La misma estructura se repite en las tres evaluaciones para facilitar su aplicación, comprensión por el alumnado y defensa oral de la programación.
 
-La calificación no se obtendrá contando actividades. Se apoyará en evidencias conservadas y vinculadas a criterios de evaluación. Una misma tarea puede requerir varios instrumentos de corrección.
+| Instrumento | Peso |
+|---|---:|
+| I1. Trabajo cotidiano y proceso de aprendizaje | 12 % |
+| I2. Proyecto o producción aplicada trimestral | 8 % |
+| Prueba escrita parcial | 30 % |
+| Prueba escrita global | 50 % |
+| **Total** | **100 %** |
 
-## 2. Diferencias operativas
+Las pruebas escritas representan el 80 % de cada evaluación. El 20 % restante procede del trabajo cotidiano y de un proyecto trimestral integrado en las situaciones de aprendizaje.
 
-| Elemento | Qué es | Ejemplo |
+## 2. I1. Trabajo cotidiano y proceso de aprendizaje, 12 %
+
+I1 no es una nota genérica de actitud ni se calcula contando deberes. Reúne evidencias del trabajo ordinario:
+
+- tareas de aula y ejercicios seleccionados;
+- cuaderno entendido como portafolio de proceso;
+- correcciones y explicación de errores;
+- aplicación y transferencia;
+- intervenciones relevantes en clase;
+- reconstrucción de razones ajenas;
+- revisión de una posición tras recibir razones o contraejemplos.
+
+### Dimensiones observables
+
+1. Realiza y conserva una muestra suficiente de tareas nucleares.
+2. Corrige errores explicando qué cambió.
+3. Aplica conceptos o procedimientos a un caso nuevo.
+4. Interviene con razones pertinentes o reconstruye correctamente una razón ajena.
+5. Mantiene el cuaderno o portafolio utilizable como evidencia de aprendizaje.
+
+No se valoran decoración, extensión, frecuencia de habla ni obediencia. Las intervenciones solo cuentan cuando aportan evidencia vinculada a un criterio.
+
+## 3. I2. Proyecto o producción aplicada trimestral, 8 %
+
+Habrá al menos un proyecto o producción aplicada por evaluación. Proyecto se entiende en sentido amplio: investigación, expediente, dictamen o producción integrada. No implica siempre trabajo grupal, producto digital ni exposición extensa.
+
+| Evaluación | Proyecto | Unidades vinculadas | Producto final |
+|---|---|---|---|
+| 1.ª | Expediente de una pregunta filosófica | UD1, con transferencia a UD2-UD3 | Pregunta, relevancia, fuentes/perspectivas, tesis, objeción y revisión |
+| 2.ª | ¿Puede razonar una máquina? | UD7, apoyada por UD5-UD6 | Dictamen filosófico basado en lógica, mecanización y límites de la evidencia |
+| 3.ª | Dictamen ante un conflicto ético-político | UD9-UD10 | Análisis ético, dimensión institucional, objeción y conclusión revisada |
+
+Los tres proyectos comparten una estructura recurrente:
+
+> pregunta → información o herramientas → posiciones → análisis → tesis → objeción → revisión
+
+## 4. Seis pruebas escritas
+
+Habrá dos pruebas por evaluación:
+
+- **Parcial, 30 %:** comprobación intermedia, menor acumulación y mayor andamiaje.
+- **Global, 50 %:** prueba integradora de la evaluación, mayor autonomía, comentario más completo y transferencia.
+
+Global no significa necesariamente todo el curso desde septiembre. Integra el periodo evaluado y recupera procedimientos anteriores cuando sean necesarios.
+
+| Código | Evaluación | Alcance orientativo |
 |---|---|---|
-| Tarea | Lo que realiza el alumnado | Examen, proyecto, dictamen o diálogo |
-| Evidencia | Producción o registro que demuestra aprendizaje | Examen respondido, informe, derivación o registro oral |
-| Instrumento | Herramienta usada para valorar la evidencia | Solucionario, escala, rúbrica o registro de observación |
-| Calificación | Traducción de valoraciones a una nota | Se decidirá al cerrar el modelo por criterios |
+| PE1 | 1.ª parcial | UD1-UD2 |
+| PE2 | 1.ª global | UD1-UD4, con mayor peso de UD3-UD4 |
+| PE3 | 2.ª parcial | UD4-UD6 |
+| PE4 | 2.ª global | UD7, lógica y síntesis de la evaluación |
+| PE5 | 3.ª parcial | UD8 e inicio de UD9 |
+| PE6 | 3.ª global | UD8-UD10, con mayor peso de UD9-UD10 |
 
-## 3. Fuentes de evidencia
+## 5. Arquitectura recurrente de los exámenes
 
-### A. Pruebas escritas individuales
+Las pruebas ordinarias mantienen una forma reconocible:
 
-Se mantienen porque permiten comprobar de manera individual, con tiempo limitado y sin ayuda externa:
+1. **Conceptos y distinciones.**
+2. **Texto.**
+3. **Comentario filosófico.**
+4. **Comparación o aplicación.**
+5. **Argumentación propia o transferencia.**
 
-- comprensión y uso de conceptos;
-- análisis de textos y problemas;
-- comparación y aplicación de teorías;
-- argumentación escrita;
-- formalización, tablas de verdad, validez, contraejemplos y deducción natural;
-- transferencia a casos nuevos.
+### Diferencia entre parcial y global
 
-**Previsión realista:** hasta dos pruebas escritas por evaluación cuando el calendario lo permita, aproximadamente seis durante el curso. La cifra es orientativa y podrá reducirse si una evaluación incluye una producción individual suficientemente robusta.
-
-Las pruebas no tienen que coincidir con una sola unidad. Pueden integrar aprendizajes de dos o tres unidades y recuperar criterios ya trabajados.
-
-### B. Proyectos y producciones aplicadas
-
-No habrá un proyecto grande por unidad. Se utilizarán cuando la naturaleza del aprendizaje exija investigar, aplicar o comunicar:
-
-- expediente de una pregunta filosófica;
-- informe de demarcación científica;
-- dictamen filosófico o ético;
-- comentario estético comparado;
-- informe de legitimidad política.
-
-Un proyecto no genera automáticamente una única nota global. Sus evidencias pueden valorarse con instrumentos comunes y, cuando sea necesario, con un instrumento específico.
-
-### C. Evidencias formativas y de proceso
-
-Incluyen:
-
-- respuestas iniciales y de salida;
-- borradores;
-- reconstrucción de la razón ajena;
-- revisión de posición;
-- observación de diálogo filosófico;
-- práctica guiada;
-- fichas de fuentes.
-
-No producen por sí mismas una nota independiente. Sirven para ajustar la enseñanza, ofrecer retroalimentación y, cuando exista registro suficiente, completar evidencias longitudinales.
-
-## 4. Instrumentos: comunes y específicos
-
-Los cinco instrumentos comunes son una caja de herramientas transversal, no los únicos instrumentos del curso.
-
-| Instrumento común | Uso posible |
+| Parcial | Global |
 |---|---|
-| Investigación y fuentes | Proyectos, informes y preguntas documentales |
-| Argumentación escrita | Exámenes, disertaciones, comentarios y dictámenes |
-| Comparación de teorías | Exámenes, cuadros comparativos y ensayos |
-| Diálogo filosófico | Deliberaciones y defensas orales |
-| Revisión y transferencia | Recuperación, antes/después y problemas nuevos |
+| Menor extensión | Mayor integración |
+| Más andamiaje | Más autonomía |
+| Primeros aprendizajes de la evaluación | Conjunto de la evaluación |
+| Aplicación próxima | Problema nuevo o transferencia |
+| Comentario guiado | Comentario más autónomo |
 
-Se añadirán instrumentos específicos:
+### Excepción funcional: PE4, lógica
 
-- solucionario y baremo de preguntas de respuesta cerrada o breve;
-- plantilla de corrección de formalización y tablas;
-- escala técnica de deducción natural;
-- guía de demarcación científica;
-- escala de análisis de imágenes;
-- escala específica del dictamen de UD7;
-- registro de deliberación ética.
+PE4 conserva la secuencia cognitiva común, adaptada al contenido:
 
-## 5. Arquitectura provisional por evaluaciones
+1. formalización;
+2. semántica y tablas;
+3. validez y contraejemplo;
+4. deducción natural;
+5. elección de herramienta;
+6. interpretación o límite filosófico breve.
 
-### Primera evaluación
+## 6. Estructura recurrente de las unidades
 
-- Una o dos pruebas escritas individuales sobre UD1-UD4.
-- EV1: expediente de una pregunta filosófica.
-- EV2: explicación naturaleza-cultura-interacción.
-- EV3: disertación breve, que podrá ser autónoma o integrarse en una prueba escrita.
-- Prácticas y respuestas de salida: formativas.
+Todas las unidades se diseñarán mediante la misma secuencia, con adaptaciones según su contenido:
 
-### Segunda evaluación
+> pregunta → respuesta inicial → herramientas → práctica → contraste → transferencia → evidencia → revisión
 
-- Una prueba escrita de UD4-UD6.
-- Una prueba individual de lógica de UD7.
-- EV6: informe de demarcación, si no se integra en la prueba anterior.
-- EV7-L: Wason inicial y autodiagnóstico.
-- EV7-T: transferencia lógica.
-- EV7-D: dictamen breve sobre si una máquina razona.
+La práctica se gradúa como:
 
-### Tercera evaluación
+> reconocer → aplicar → decidir
 
-- Una prueba escrita sobre estética y/o transición a ética.
-- Una prueba escrita integradora de ética y política.
-- EV8-P: comentario estético comparado.
-- EV9-P y EV9-D: dictamen ético y registro de deliberación.
-- EV10-P y EV10-O: informe de legitimidad y respuesta breve bajo objeciones.
+Esta recurrencia permite al alumnado anticipar el proceso y facilita la defensa oral de cualquier unidad extraída.
 
-Esta distribución es un máximo de trabajo posible, no una obligación de acumular todos los productos. Al desarrollar cada unidad se decidirá qué evidencia puede integrarse en una prueba y qué evidencia necesita formato propio.
+## 7. Relación entre SdA, proyecto y examen
 
-## 6. Evaluación de UD7 como ejemplo
+- La situación de aprendizaje organiza la experiencia completa.
+- El proyecto trimestral constituye una evidencia integrada en una SdA, pero no agota la SdA.
+- El examen aporta evidencia individual bajo condiciones comunes.
+- I1 muestra proceso, práctica, corrección y mejora.
+- No se evalúa dos veces lo mismo: si un comentario o dictamen se integra en un examen, no se exige otro producto equivalente salvo que observe un aprendizaje diferente.
 
-| Tarea | Evidencia | Instrumentos |
-|---|---|---|
-| Prueba escrita de lógica | Examen respondido | Solucionario de formalización y tablas; escala de validez y contraejemplo; escala técnica de deducción natural |
-| Wason antes/después | Respuesta inicial y autodiagnóstico | Registro longitudinal y escala breve de explicación de falacia/sesgo |
-| Problema nuevo | Resolución argumentada | Instrumento de revisión y transferencia |
-| Dictamen final | Texto breve individual | Escala específica de evidencia, límite y conclusión |
+## 8. Criterios de evaluación
 
-El examen acredita destrezas lógicas; el dictamen no debe repetirlas exhaustivamente. El dictamen observa la delimitación filosófica de lo que la mecanización permite concluir.
+Se conserva como referencia el reparto de pesos por criterios aportado para cada evaluación. Antes de incorporarlo como modelo definitivo se auditarán las fórmulas y se comprobará que cada peso se vincula a preguntas, tareas o registros observables.
 
-## 7. Recuperación y mejora
+El proceso será:
 
-- La recuperación se vinculará a criterios y aprendizajes no acreditados, no a repetir de forma idéntica todas las tareas.
-- Una prueba escrita podrá recuperarse mediante otra prueba equivalente.
-- Una producción podrá revisarse con retroalimentación o sustituirse por una tarea de transferencia equivalente.
-- Una evidencia posterior de mayor autonomía podrá mejorar la valoración anterior del mismo criterio.
-- Los criterios 9.1 y 9.2, concentrados en UD8, necesitarán una oportunidad específica de recuperación.
+> tarea real → evidencia → criterio observable → instrumento de corrección → calificación
 
-## 8. Decisiones pendientes
+No se diseñará primero una ponderación abstracta para obligar después a las tareas a encajar en ella.
 
-1. Número definitivo de pruebas escritas, según calendario y carga real.
-2. Función de una posible prueba global por evaluación.
-3. Ponderación entre evidencias y conversión a nota numérica.
-4. Formatos definitivos de los dictámenes de UD7 y UD9.
-5. Instrumentos comunes y específicos en su versión operativa.
-6. Procedimiento de recuperación y mejora de cada criterio.
+## 9. Recuperación y mejora
 
-## 9. Decisión consolidada
+- La prueba parcial puede aportar información para ajustar el aprendizaje antes de la global.
+- Las pruebas escritas se recuperan mediante pruebas equivalentes.
+- Los proyectos pueden revisarse o sustituirse por una producción equivalente.
+- I1 se valora mediante muestras acumuladas y puede mejorar durante la evaluación.
+- Una evidencia posterior más autónoma puede actualizar la valoración de un criterio ya observado.
 
-Se mantiene un modelo mixto y realista:
+## 10. Decisiones consolidadas
 
-> exámenes individuales + proyectos o producciones aplicadas seleccionadas + evidencias formativas y de proceso.
+- Seis pruebas escritas anuales: parcial y global en cada evaluación.
+- Peso recurrente 12 + 8 + 30 + 50.
+- Texto y comentario como elementos habituales de los exámenes.
+- I1 significa trabajo cotidiano y proceso, no actitud.
+- I2 significa proyecto o producción aplicada, al menos uno por trimestre.
+- Los proyectos quedan integrados en las SdA.
+- La estructura de unidades, proyectos y exámenes será recurrente y aprendible.
 
-Los instrumentos comunes se reutilizan dentro de esas tareas y se complementan con instrumentos específicos. No sustituyen a los exámenes ni obligan a convertir cada unidad en un proyecto.
+## 11. Pendientes
+
+1. Auditar e incorporar la tabla exacta de pesos por criterio de cada evaluación.
+2. Diseñar PE1 y su plantilla de corrección para probar el modelo.
+3. Diseñar los instrumentos operativos de I1 e I2.
+4. Determinar procedimiento exacto de recuperación y conversión de criterios a nota.
