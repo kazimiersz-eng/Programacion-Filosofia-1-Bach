@@ -22,7 +22,7 @@
 
 | UD | Título problemático | Subtítulo curricular | Evaluación | Sesiones | Arquitectura didáctica |
 |---:|---|---|---|---:|---|
-| 1 | ¿Para qué sirve la filosofía? | El saber filosófico | 1.ª | 9 | Secuencia problemática propia |
+| 1 | ¿Para qué sirve la filosofía? | El saber filosófico | 1.ª | 8 | Secuencia problemática propia |
 | 2 | ¿Nacemos humanos o aprendemos a serlo? | Naturaleza y cultura en el ser humano | 1.ª | 8 | Primera fase de una SdA longitudinal sobre la condición humana |
 | 3 | ¿Necesita sentido la existencia? | El ser humano y el sentido de la existencia | 1.ª | 6 | Segunda fase de la SdA longitudinal sobre la condición humana |
 | 4 | ¿Qué significa que algo sea real? | Realidad, apariencia y objetos ideales | 1.ª / 2.ª | 8 | Primera fase de una investigación longitudinal sobre realidad y conocimiento |
@@ -30,7 +30,7 @@
 | 6 | ¿Qué hace científico a un conocimiento? | El conocimiento científico | 2.ª | 7 | Tercera fase y transferencia de la investigación sobre conocimiento |
 | 7 | ¿Puede razonar una máquina? | Lenguaje, razonamiento, lógica e inteligencia artificial | 2.ª | 11 | SdA amplia y autónoma |
 | 8 | ¿Qué hacemos cuando creamos? | Capacidad simbólica, arte e imagen | 2.ª / 3.ª | 8 | Secuencia problemática propia |
-| 9 | ¿Cómo debemos decidir ante un conflicto moral? | Teorías morales y problemas éticos actuales | 3.ª | 10 | SdA amplia |
+| 9 | ¿Cómo debemos decidir ante un conflicto moral? | Teorías morales y problemas éticos actuales | 3.ª | 11 | SdA amplia |
 | 10 | ¿Por qué debemos obedecer al poder político? | Organización social, legitimidad y poder | 3.ª | 8 | Secuencia problemática propia |
 |  | **Total** |  |  | **82** |  |
 
@@ -38,7 +38,7 @@
 
 ### UD1. ¿Para qué sirve la filosofía?
 
-- **Sesiones:** 9.
+- **Sesiones:** 8.
 - **Evaluación:** primera.
 - **Problema de entrada:** el alumnado suele identificar la filosofía con opiniones personales, historia de autores o preguntas sin respuesta.
 - **Aprendizaje nuclear:** distinguir una pregunta filosófica de una pregunta meramente factual y utilizar procedimientos iniciales de indagación, argumentación y diálogo.
@@ -75,7 +75,7 @@
 - **Evidencia principal:** disertación breve o diálogo escrito: tesis, razones, objeción y respuesta.
 - **Instrumento provisional:** escala de argumentación filosófica.
 - **Criterios prioritarios:** 2.1, 3.1, 4.1, 5.1, 5.2 y 6.2.
-- **Saberes principales:** A.2, existencia humana, identidad personal, conciencia, volición y concepciones filosóficas del ser humano.
+- **Saberes principales:** A.2, existencia humana, identidad personal, conciencia, volición y concepciones filosóficas del ser humano; B.2, libertad y determinismo, existencia de Dios; transhumanismo como transferencia acotada.
 - **SdA asociada:** cierre de «¿Qué significa llegar a ser humano?».
 - **Dependencia:** recibe de UD2 la distinción naturaleza-cultura.
 - **Qué deja abierto:** para orientar la existencia debemos aclarar qué consideramos real y qué estatuto damos a experiencias, objetos e ideas.
@@ -90,7 +90,7 @@
 - **Evidencia principal:** mapa ontológico justificado y defensa de dos decisiones fronterizas.
 - **Instrumento provisional:** rúbrica breve de distinción conceptual y justificación.
 - **Criterios prioritarios:** 2.1, 3.1, 3.3, 5.1, 5.2 y 7.1.
-- **Saberes principales:** B.2, apariencia y realidad; realidades virtuales; unidad y pluralidad; categorías y modos de ser; objetos físicos e ideales.
+- **Saberes principales:** B.2, apariencia y realidad; realidades virtuales; unidad y pluralidad; categorías y modos de ser; entidades físicas, objetos ideales, universales, tiempo y cambio.
 - **SdA asociada:** primera fase de «¿Qué podemos conocer de la realidad?».
 - **Dependencia:** prolonga la reflexión sobre identidad y experiencia.
 - **Qué deja abierto:** incluso si distinguimos modos de realidad, necesitamos justificar cómo conocemos y con qué límites.
@@ -105,7 +105,7 @@
 - **Evidencia principal:** dictamen epistemológico sobre si un caso constituye conocimiento y por qué.
 - **Instrumento provisional:** escala de uso de conceptos y evaluación de razones.
 - **Criterios prioritarios:** 2.1, 3.1, 3.3, 5.1, 5.2 y 6.2.
-- **Saberes principales:** B.1, definición, posibilidad y límites del conocimiento; teorías de la verdad; racionalismo, empirismo y síntesis kantiana; dimensión social del conocimiento.
+- **Saberes principales:** B.1, definición, posibilidad y límites del conocimiento; teorías de la verdad; racionalismo, empirismo y síntesis kantiana; desinformación y posverdad; dimensión social y política del conocimiento; conocimiento, poder e intereses.
 - **SdA asociada:** segunda fase de «¿Qué podemos conocer de la realidad?».
 - **Dependencia:** recibe de UD4 la distinción entre lo que aparece y lo que es.
 - **Qué deja abierto:** aunque podamos justificar creencias, falta explicar la especificidad y los límites del conocimiento científico.
@@ -119,8 +119,8 @@
 - **Actividad vertebradora:** evaluación de una afirmación o controversia mediante criterios de demarcación, evidencia y metodología.
 - **Evidencia principal:** informe de demarcación y evaluación de una afirmación.
 - **Instrumento provisional:** matriz de criterios y justificación.
-- **Criterios prioritarios:** 1.1, 2.1, 3.1, 3.3, 7.1 y 7.1 como integración interdisciplinar.
-- **Saberes principales:** B.1, saber científico, demarcación, metodologías científicas, filosofía de la ciencia, tecnociencia y límites del conocimiento científico.
+- **Criterios prioritarios:** 1.1, 3.3, 5.1, 6.1, 6.2 y 7.1.
+- **Saberes principales:** B.1, saber científico, demarcación, metodologías científicas, filosofía de la ciencia, tecnociencia, límites del conocimiento científico, desafíos de las TIC y papel de la mujer en la ciencia y otros saberes.
 - **SdA asociada:** cierre y transferencia de «¿Qué podemos conocer de la realidad?».
 - **Dependencia:** aplica las categorías epistemológicas de UD5.
 - **Qué deja abierto:** si algunos procedimientos racionales pueden formalizarse, cabe preguntar si una máquina puede ejecutarlos y en qué sentido eso es razonar.
@@ -150,14 +150,14 @@
 - **Evidencia principal:** comentario estético comparado o curaduría razonada de una pequeña selección.
 - **Instrumento provisional:** escala de interpretación, concepto y justificación.
 - **Criterios prioritarios:** 2.1, 3.1, 5.1, 7.1, 9.1 y 9.2.
-- **Saberes principales:** C.2, definición y problemas de la estética; arte, belleza y gusto; teorías clásicas, modernas y contemporáneas; imagen y cultura audiovisual.
+- **Saberes principales:** C.2, definición y problemas de la estética; arte, belleza y gusto; teorías clásicas, modernas y contemporáneas; ética y estética; papel político del arte; imagen y cultura audiovisual.
 - **SdA asociada:** secuencia propia.
 - **Dependencia:** contrasta ejecución formal y producción simbólica.
 - **Qué deja abierto:** la capacidad de crear y representar no determina cómo debemos actuar ni resolver conflictos normativos.
 
 ### UD9. ¿Cómo debemos decidir ante un conflicto moral?
 
-- **Sesiones:** 10.
+- **Sesiones:** 11.
 - **Evaluación:** tercera.
 - **Problema de entrada:** desacuerdos morales en los que distintos principios ofrecen respuestas incompatibles.
 - **Aprendizaje nuclear:** comparar teorías éticas y utilizarlas críticamente para deliberar sobre un problema actual sin reducir la decisión a opinión o aplicación mecánica.
@@ -165,7 +165,7 @@
 - **Evidencia principal:** dictamen ético individual posterior a la deliberación, con tesis, marco teórico, objeción y límites.
 - **Instrumento provisional:** rúbrica de deliberación y dictamen.
 - **Criterios prioritarios:** 3.1, 3.4, 4.1, 5.1, 5.2, 8.1 y 8.2.
-- **Saberes principales:** C.1, deliberación moral; cognitivismo y emotivismo; relativismo; ética de mínimos; consecuencialismo, deber y virtud; Kant, utilitarismo; éticas del cuidado y aplicadas; problemas éticos actuales.
+- **Saberes principales:** C.1, deliberación moral; cognitivismo y emotivismo; relativismo; ética de mínimos; consecuencialismo, deber y virtud; Kant y Nietzsche; éticas del cuidado, medioambiental y aplicadas; derechos humanos y problemas éticos actuales seleccionados.
 - **SdA asociada:** SdA amplia sobre conflicto moral.
 - **Dependencia:** aprovecha las herramientas argumentativas y dialógicas de UD7.
 - **Qué deja abierto:** los conflictos morales individuales remiten a instituciones, normas, autoridad, justicia y distribución del poder.
@@ -180,7 +180,7 @@
 - **Evidencia principal:** informe de legitimidad o defensa oral breve de un principio político sometida a objeciones.
 - **Instrumento provisional:** escala de análisis político y argumentación.
 - **Criterios prioritarios:** 3.1, 3.4, 4.1, 5.1, 7.1, 8.1 y 8.2.
-- **Saberes principales:** C.1, ser humano como ser social; legalidad y legitimidad; justicia; fundamento de la organización social y del poder; contractualismo; democracia; Estado social de derecho; libertad, igualdad, individuo, Estado y distribución de la riqueza.
+- **Saberes principales:** C.1, ser humano como ser social; legalidad y legitimidad; justicia; fundamento de la organización social y del poder; contractualismo; democracia y Estado social de derecho en España; libertad, igualdad, individuo, Estado, trabajo, propiedad y riqueza; liberalismo, utilitarismo y comunitarismo; feminismo, movimientos sociales, prevención de conflictos, Holocausto y crítica de la razón instrumental.
 - **SdA asociada:** secuencia problemática propia.
 - **Dependencia:** traslada la deliberación moral al plano institucional.
 - **Qué deja abierto:** cierre anual mediante revisión de cómo han cambiado las formas de preguntar, argumentar y juzgar.
@@ -239,3 +239,18 @@ La programación no presupone que todas las sesiones previstas se impartan sin a
 3. Renombrar la carpeta `UPxx_Puede_razonar_una_maquina` como `UD07_Puede_razonar_una_maquina`.
 4. Actualizar la temporalización anual de la programación.
 5. Desarrollar primero el esqueleto defendible de las otras nueve unidades, sin intentar convertirlas todavía en documentos completos.
+
+## 8. Integración de la auditoría curricular
+
+Esta versión incorpora las correcciones del mapa anual de saberes y de la matriz de criterios y evidencias:
+
+- UD1 se ajusta a 8 sesiones para evitar una introducción enciclopédica.
+- UD9 pasa a 11 sesiones por su mayor carga ética y deliberativa.
+- UD3 explicita libertad, determinismo, existencia de Dios y transhumanismo acotado.
+- UD4 incorpora universales, tiempo, cambio y realidades virtuales.
+- UD5 incorpora verdad, desinformación, posverdad, poder e intereses.
+- UD6 corrige la duplicación del criterio 7.1 e incorpora tecnociencia y mujer en la ciencia.
+- UD8 hace explícita la relación ética-estética y el papel político del arte.
+- UD9 y UD10 seleccionan problemas vertebradores para evitar el tratamiento en catálogo.
+
+Las evidencias e instrumentos siguen siendo provisionales hasta completar el inventario anual y probar su viabilidad en sesiones reales.
