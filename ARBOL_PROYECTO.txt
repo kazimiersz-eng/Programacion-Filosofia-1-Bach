@@ -1,0 +1,232 @@
+﻿# ARBOL DEL PROYECTO
+
+Programacion-Filosofia-1-Bach
++-- 00_Gestion_programacion
+|   +-- Calendario_trabajo.md
+|   +-- Control_versiones.md
+|   +-- Decisiones consolidadas sobre evaluación.md
+|   +-- Pendientes.md
+|   +-- Registro_decisiones.md
++-- 01_Programacion_didactica
+|   +-- Atencion_diferencias.md
+|   +-- Competencias_clave.md
+|   +-- Competencias_especificas.md
+|   +-- Contextualizacion.md
+|   +-- Evaluacion.md
+|   +-- Matriz_anual_unidades.md
+|   +-- Metodologia.md
+|   +-- Objetivos_etapa.md
+|   +-- Temporalizacion_anual.md
++-- 02_Curriculo
+|   +-- Normativa
+|   |   +-- .gitkeep
+|   +-- Criterios_literales.md
+|   +-- Mapa_saberes_unidades.md
+|   +-- Matriz_criterios_unidades_evidencias.md
+|   +-- Matriz_curricular_anual.md
+|   +-- Saberes_literales.md
++-- 03_Unidades_programacion
+|   +-- UD01_Para_que_sirve_la_filosofia
+|   |   +-- 04_Sesiones
+|   |   |   +-- .gitkeep
+|   |   |   +-- S01_Todas_las_preguntas_son_del_mismo_tipo.md
+|   |   +-- 05_Recursos
+|   |   |   +-- .gitkeep
+|   |   |   +-- R01_Banco_preguntas_iniciales.md
+|   |   |   +-- R02_Ficha_diagnostica.md
+|   |   |   +-- README.md
+|   |   +-- 00_Documento_maestro.md
+|   |   +-- 01_Matriz_sesiones.md
+|   |   +-- 02_Proyecto_trimestral_I2.md
+|   |   +-- 03_Defensa_oposicion.md
+|   +-- UPxx_Puede_razonar_una_maquina
+|   |   +-- 00_Gestion
+|   |   |   +-- Inventario_migracion.txt
+|   |   |   +-- Registro_decisiones.md
+|   |   +-- 01_Documento_maestro
+|   |   |   +-- Documento_maestro.docx
+|   |   |   +-- Documento_maestro.md
+|   |   |   +-- Matriz_sesiones.docx
+|   |   |   +-- Matriz_sesiones.md
+|   |   |   +-- Plantilla_sesion.docx
+|   |   |   +-- Plantilla_sesion.md
+|   |   +-- 02_Curriculo
+|   |   |   +-- .gitkeep
+|   |   +-- 03_Sesiones
+|   |   |   +-- S01_Razonamos_tan_bien_como_creemos 1.docx
+|   |   |   +-- Sesión 1 completa en Markdown.md
+|   |   |   +-- Sesion_01_Wason.md
+|   |   |   +-- Sesion_04_Validez.md
+|   |   |   +-- Sesion_08_Mecanizacion.md
+|   |   +-- 04_Recursos
+|   |   |   +-- R01_Wason
+|   |   |   |   +-- .gitkeep
+|   |   |   +-- R02_Formalizacion
+|   |   |   |   +-- .gitkeep
+|   |   |   +-- R03_Tablas_verdad
+|   |   |   |   +-- .gitkeep
+|   |   |   +-- R04_Validez
+|   |   |   |   +-- .gitkeep
+|   |   |   +-- R05_Deduccion_natural
+|   |   |   |   +-- .gitkeep
+|   |   |   +-- R06_Mecanizacion
+|   |   |   |   +-- Calculadora_logica
+|   |   |   |   |   +-- .gitkeep
+|   |   |   +-- R07_Falacias_sesgos
+|   |   |   |   +-- .gitkeep
+|   |   |   +-- R08_Transferencia
+|   |   |   |   +-- .gitkeep
+|   |   |   +-- R09_Dictamen_final
+|   |   |   |   +-- .gitkeep
+|   |   |   +-- Inventario_recursos.md
+|   |   +-- 05_Evaluacion
+|   |   |   +-- Sistema_evaluacion.md
+|   |   +-- 06_Alumno
+|   |   |   +-- .gitkeep
+|   |   +-- 07_Version_oposicion
+|   |   |   +-- Version_oposicion.md
+|   |   +-- 08_Publicaciones
+|   |   |   +-- eXeLearning
+|   |   |   |   +-- .gitkeep
+|   |   |   +-- Moodle
+|   |   |   |   +-- .gitkeep
+|   |   |   +-- PDF
+|   |   |   |   +-- .gitkeep
+|   |   |   +-- Web
+|   |   |   |   +-- .gitkeep
+|   |   |   +-- Arquitectura_portable.md
+|   |   +-- 09_Historico
+|   |   |   +-- Documento_rescate_original.md
+|   |   +-- README.md
+|   +-- 00_Plantilla_maestra_unidad_didactica.md
+|   +-- Plantilla maestra recurrente en Markdown.md
++-- 04_Evaluacion_global
+|   +-- Pruebas_escritas
+|   |   +-- Diseño provisional de PE1.md
+|   +-- Instrumentos_comunes.md
+|   +-- Inventario anual de evidencias.md
+|   +-- Modelo provisional de evaluación anual.md
+|   +-- Modelo_calificacion.md
+|   +-- Recuperacion.md
+|   +-- Registro_criterios.md
+|   +-- Reparto canónico de criterios e instrumentos.md
+|   +-- Reparto_criterios_evaluación.csv
++-- 05_Recursos_comunes
+|   +-- Accesibilidad
+|   |   +-- .gitkeep
+|   +-- Dialogo_filosofico
+|   |   +-- .gitkeep
+|   +-- Plantillas
+|   |   +-- .gitkeep
+|   +-- Textos
+|   |   +-- .gitkeep
++-- 06_Defensa_oposicion
+|   +-- Materiales_exposicion
+|   |   +-- .gitkeep
+|   +-- Guion_defensa_programacion.md
+|   +-- Guion_defensa_unidad.md
+|   +-- Preguntas_tribunal.md
++-- 07_Publicaciones
+|   +-- eXeLearning
+|   |   +-- .gitkeep
+|   +-- Moodle
+|   |   +-- .gitkeep
+|   +-- PDF
+|   |   +-- .gitkeep
+|   +-- Web
+|   |   +-- .gitkeep
++-- 09_Historico
+|   +-- Backup_migracion_SdA_20261121_123649
+|   |   +-- 00_Gestion
+|   |   |   +-- Control_versiones.md
+|   |   |   +-- Pendientes.md
+|   |   |   +-- Registro_decisiones.md
+|   |   +-- 01_Documento_maestro
+|   |   |   +-- Arquitectura_evaluacion.md
+|   |   |   +-- Documento_maestro.md
+|   |   |   +-- Matriz_sesiones.md
+|   |   |   +-- Plantilla_sesion.md
+|   |   +-- 02_Curriculo
+|   |   |   +-- Conexion_curricular.md
+|   |   |   +-- Criterios_aplicados.md
+|   |   |   +-- Saberes_aplicados.md
+|   |   +-- 03_Sesiones
+|   |   |   +-- S01_Razonamos_tan_bien_como_creemos.md
+|   |   |   +-- S02_Formalizacion.md
+|   |   |   +-- S03_Semantica.md
+|   |   |   +-- S04_Validez_y_contraejemplos.md
+|   |   |   +-- S05_Deduccion_I.md
+|   |   |   +-- S06_Deduccion_II.md
+|   |   |   +-- S07_Deduccion_III.md
+|   |   |   +-- S08_Mecanizacion.md
+|   |   |   +-- S09_Falacias_y_sesgos.md
+|   |   |   +-- S10_Transferencia.md
+|   |   |   +-- S11_Dictamen_final.md
+|   |   +-- 04_Recursos
+|   |   |   +-- R01_Wason
+|   |   |   |   +-- .gitkeep
+|   |   |   +-- R02_Formalizacion
+|   |   |   |   +-- .gitkeep
+|   |   |   +-- R03_Tablas_verdad
+|   |   |   |   +-- .gitkeep
+|   |   |   +-- R04_Validez
+|   |   |   |   +-- .gitkeep
+|   |   |   +-- R05_Deduccion_natural
+|   |   |   |   +-- .gitkeep
+|   |   |   +-- R06_Mecanizacion
+|   |   |   |   +-- Calculadora_logica
+|   |   |   |   |   +-- .gitkeep
+|   |   |   +-- R07_Falacias_sesgos
+|   |   |   |   +-- .gitkeep
+|   |   |   +-- R08_Transferencia
+|   |   |   |   +-- .gitkeep
+|   |   |   +-- R09_Dictamen_final
+|   |   |   |   +-- .gitkeep
+|   |   +-- 05_Evaluacion
+|   |   |   +-- Instrumentos.md
+|   |   |   +-- Inventario_evidencias.md
+|   |   |   +-- Registro_docente.md
+|   |   |   +-- Sistema_evaluacion.md
+|   |   +-- 06_Alumno
+|   |   |   +-- Cuaderno_alumno.md
+|   |   |   +-- Instrucciones_generales.md
+|   |   |   +-- Producto_final.md
+|   |   +-- 06_Recursos
+|   |   |   +-- Inventario_recursos.md
+|   |   +-- 07_Version_oposicion
+|   |   |   +-- Concrecion_curricular.md
+|   |   |   +-- Defensa_metodologica.md
+|   |   |   +-- Evaluacion.md
+|   |   |   +-- Justificacion.md
+|   |   +-- 08_Publicaciones
+|   |   |   +-- eXeLearning
+|   |   |   |   +-- .gitkeep
+|   |   |   +-- Moodle
+|   |   |   |   +-- .gitkeep
+|   |   |   +-- PDF
+|   |   |   |   +-- .gitkeep
+|   |   |   +-- Web
+|   |   |   |   +-- .gitkeep
+|   |   +-- 08_Version_plataforma
+|   |   |   +-- Arquitectura_portable.md
+|   |   +-- 09_Historico
+|   |   |   +-- Documento_rescate_original.md
+|   |   |   +-- README.md
+|   |   +-- 09_Version_oposicion
+|   |   |   +-- Version_oposicion.md
+|   |   +-- 00_LEEME.md
+|   |   +-- 01_Documento_maestro.docx
+|   |   +-- 01_Documento_maestro.md
+|   |   +-- 02_Matriz_sesiones.docx
+|   |   +-- 02_Matriz_sesiones.md
+|   |   +-- 03_Plantilla_sesion.docx
+|   |   +-- 03_Plantilla_sesion.md
+|   |   +-- 07_Registro_decisiones.md
+|   |   +-- Documento_rescate_original.md
+|   |   +-- README.md
+|   +-- Duplicados_para_revisar
+|   +-- limpieza_duplicados.log
+|   +-- README.md
+|   +-- Registro_migracion_SdA_20261121_123649.txt
++-- ARBOL_PROYECTO.txt
++-- README.md
