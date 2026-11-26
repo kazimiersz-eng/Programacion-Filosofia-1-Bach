@@ -1,136 +1,322 @@
 # UD01. ¿Para qué sirve la filosofía?
 
-**Subtítulo curricular:** El saber filosófico  
+**Materia:** Filosofía · 1.º de Bachillerato  
 **Evaluación:** primera  
 **Duración:** 8 sesiones de 55 minutos  
-**Arquitectura:** situación problemática propia y proyecto trimestral I2  
-**Estado:** PROVISIONAL, esqueleto defendible pendiente de desarrollo sesión a sesión.
+**Proyecto vinculado:** I2 · Expediente de una pregunta filosófica  
+**Estado:** versión revisada y simplificada
 
-## 1. Función de la unidad
+## 1. Sentido de la unidad
 
-### Problema de entrada
+La unidad introduce la filosofía como una práctica de investigación, no como una lista inicial de autores, ramas o definiciones. El alumnado parte de preguntas próximas, aprende a distinguir qué tipo de trabajo exige responderlas y construye progresivamente una investigación filosófica breve.
 
-El alumnado puede identificar la filosofía con opiniones personales, frases célebres, historia de autores o preguntas que carecen de respuesta. La unidad debe producir una experiencia de indagación antes de institucionalizar una definición del saber filosófico.
+La secuencia pretende que el alumnado trabaje en clase:
 
-### Aprendizaje nuclear
+```text
+distinguir preguntas
+→ formular un problema
+→ construir una tesis y razones
+→ recibir una objeción
+→ revisar la respuesta
+→ seleccionar fuentes
+→ delimitar la investigación
+→ redactar y entregar
+```
 
-Al terminar, el alumnado distingue una pregunta filosófica de una pregunta meramente factual, reconoce la necesidad de justificar y revisar respuestas y utiliza procedimientos iniciales de investigación, argumentación y diálogo.
+La unidad evita dos reducciones frecuentes:
 
-### Qué deja abierto
+- identificar filosofía con opinión subjetiva;
+- identificar aprendizaje filosófico con memorización de definiciones.
 
-Si la filosofía pregunta por el sentido, el conocimiento y la acción, la siguiente cuestión es qué tipo de ser formula esas preguntas y cuánto depende de naturaleza y cultura.
+## 2. Pregunta de la unidad
 
-## 2. Pregunta articuladora
+> ¿Para qué sirve la filosofía?
 
-> ¿Para qué sirve la filosofía si sus preguntas no siempre tienen una respuesta definitiva?
+La respuesta no se ofrece de antemano. Se construye mediante la experiencia de formular problemas, justificar posiciones, contrastar fuentes y revisar conclusiones.
 
-## 3. Secuencia recurrente
+## 3. Problema de entrada
 
-> pregunta → respuesta inicial → herramientas → práctica → contraste → transferencia → evidencia → revisión
+El alumnado puede comenzar con ideas como:
 
-La práctica se organiza como:
+- una pregunta filosófica es cualquier pregunta difícil;
+- es filosófica porque no tiene respuesta;
+- todas las respuestas valen porque dependen de la opinión;
+- filosofar consiste en decir lo que cada persona piensa;
+- las fuentes sirven para encontrar una respuesta que confirme la posición inicial.
 
-> reconocer → aplicar → decidir
+La unidad somete estas intuiciones a contraste y proporciona herramientas mínimas para corregirlas.
 
-## 4. Currículo
+## 4. Aprendizajes nucleares
 
-### Saberes principales, P
+Al terminar la unidad, el alumnado será capaz de:
 
-- características y concepciones del saber filosófico;
-- divisiones tradicionales y áreas actuales de investigación;
-- vigencia y utilidad de la filosofía ante los retos del siglo XXI;
-- métodos y herramientas básicos: fuentes, identificación de problemas, pensamiento y diálogo argumentativos, investigación y disertación;
-- relación de la filosofía con otros campos del saber.
+1. distinguir preguntas factuales, técnicas y filosóficas según el procedimiento necesario para responderlas;
+2. reconocer que una pregunta filosófica examina conceptos o supuestos, exige razones y admite posiciones rivales justificables;
+3. diferenciar pregunta, problema, tesis y razones;
+4. reconstruir una posición antes de objetarla;
+5. formular una objeción pertinente y revisar una tesis;
+6. seleccionar fuentes o perspectivas explicando su función y sus límites;
+7. delimitar una investigación mediante un problema principal, una conexión secundaria, un saber externo y un límite;
+8. elaborar y revisar un expediente filosófico breve;
+9. comparar la respuesta inicial y la final mediante cambios concretos.
 
-### Saberes secundarios, S
+## 5. Conocimientos y herramientas
 
-- breve recensión histórica ligada al tránsito del mito al logos;
-- discriminación en la tradición filosófica como problema transversal y criterio de revisión de fuentes.
+### Conceptos básicos
 
-### Criterios prioritarios
+- pregunta factual, técnica y filosófica;
+- concepto y supuesto;
+- problema filosófico;
+- tesis;
+- razón y ejemplo;
+- reconstrucción;
+- objeción;
+- respuesta y revisión;
+- fuente, pertinencia, evidencia y contraste;
+- área filosófica principal;
+- límite de una investigación.
 
-- **1.1:** procedimientos iniciales de investigación y tratamiento de fuentes.
-- **1.2:** elaboración original del expediente filosófico.
-- **2.1:** reconocimiento de problemas filosóficos.
-- **3.1 y 3.3:** argumentación inicial y herramientas de pensamiento crítico.
-- **4.1:** diálogo filosófico estructurado.
+### Procedimientos recurrentes
 
-### Evidencia calificable principal
+- clasificar y justificar;
+- formular problemas;
+- construir tesis;
+- ofrecer razones diferentes;
+- distinguir razón y ejemplo;
+- reconstruir una posición ajena;
+- objetar sin cambiar de tema;
+- utilizar fuentes con una función concreta;
+- delimitar;
+- escribir, recibir retroalimentación y corregir.
 
-**I2, proyecto trimestral:** expediente de una pregunta filosófica.
+## 6. Criterios de evaluación movilizados
 
-## 5. Proyecto I2 de la primera evaluación
+### Criterios prioritarios del proyecto I2
+
+- **1.1:** búsqueda, selección, análisis y uso responsable de fuentes.
+- **1.2:** elaboración original, autónoma, organizada y comunicable.
+- **2.1:** reconocimiento y formulación de problemas filosóficos relevantes.
+
+### Criterios especialmente trabajados durante el proceso
+
+- **3.1:** producción y evaluación de argumentos.
+- **3.4:** detección de problemas, consideración de objeciones y corrección no arbitraria.
+- **4.1:** diálogo racional mediante reconstrucción, objeción y respuesta.
+
+Los criterios se concretarán conforme al currículo autonómico y a la matriz anual canónica. La unidad no pretende calificar todos los criterios mediante todos los instrumentos.
+
+## 7. Secuencia de sesiones
+
+| S | Pregunta | Operación nuclear | Producción principal |
+|---:|---|---|---|
+| 1 | ¿Todas las preguntas se responden igual? | Distinguir | Clasificación justificada y pregunta candidata |
+| 2 | ¿Qué convierte una pregunta en filosófica? | Reconocer y reformular | Pregunta reformulada mediante tres rasgos |
+| 3 | ¿Cómo se construye una respuesta filosófica? | Construir | Problema, tesis y dos razones |
+| 4 | ¿Qué ocurre cuando alguien objeta? | Objetar y revisar | Tesis revisada tras una objeción pertinente |
+| 5 | ¿Qué fuentes necesito y para qué? | Seleccionar y limitar | Dos fuentes o perspectivas con función y límites |
+| 6 | ¿Qué problema estoy investigando? | Delimitar | Formulación viable del proyecto |
+| 7 | Taller del expediente filosófico | Redactar y corregir | Borrador completo revisado |
+| 8 | ¿Cómo ha cambiado mi respuesta? | Integrar y comparar | Expediente final y balance individual |
+
+## 8. Principio metodológico
+
+Cada sesión contiene:
+
+- una operación filosófica nuclear;
+- una producción principal;
+- un tiempo amplio de trabajo del alumnado;
+- una corrección o decisión visible.
+
+La estructura habitual será:
+
+| Tiempo aproximado | Función |
+|---:|---|
+| 10-15 minutos | Activación, caso común o explicación breve |
+| 25-30 minutos | Trabajo nuclear individual o en pareja |
+| 10-15 minutos | Contraste, corrección y cierre |
+
+No se exige que todas las sesiones incluyan múltiples agrupamientos, una ficha completa, debate, transferencia y salida. La actividad se selecciona según su función en el aprendizaje.
+
+## 9. Proyecto I2
 
 ### Producto
 
-Expediente individual o por parejas con cierre individual:
+**Expediente de una pregunta filosófica**, de dos o tres páginas equivalentes.
 
-1. pregunta elegida;
-2. explicación de por qué es filosófica;
-3. relevancia personal, social o cultural;
-4. conceptos implicados;
-5. dos perspectivas o fuentes;
-6. tesis provisional;
-7. objeción pertinente;
-8. revisión final.
+### Estructura
 
-### Restricciones
+```text
+pregunta y problema
+→ conceptos necesarios
+→ fuentes o perspectivas
+→ tesis y dos razones
+→ objeción
+→ respuesta y tesis revisada
+→ límite y cuestión abierta
+```
 
-- dos o tres páginas equivalentes;
-- parte sustancial elaborada en clase;
-- fuentes identificadas;
-- no exige presentación extensa de todo el alumnado;
-- si se hace en pareja, la tesis y revisión finales son individuales.
+### Desarrollo
 
-### Estructura recurrente del proyecto
+El proyecto se construye progresivamente en S01-S06, se redacta principalmente en S07 y se corrige y entrega en S08. La localización o comprobación de fuentes puede requerir trabajo fuera del aula, pero la redacción no se desplaza íntegramente a casa.
 
-> pregunta → información/perspectivas → análisis → tesis → objeción → revisión
+### Evidencia individual
 
-## 6. Evaluación de la unidad
+Aunque la búsqueda, el contraste o la revisión puedan realizarse en pareja, deben ser individuales:
 
-### I1, trabajo cotidiano
+- la tesis revisada;
+- la respuesta a la objeción;
+- la conclusión provisional;
+- el límite;
+- el balance antes/después.
 
-Se conservarán muestras de:
+## 10. Evaluación e instrumentos
 
-- clasificación y transformación de preguntas;
-- corrección de una pregunta mal formulada;
-- reconstrucción de una razón ajena;
-- aplicación de una distinción filosófica;
-- revisión de la respuesta inicial.
+### I1 · Trabajo cotidiano y proceso · 12 % trimestral
 
-### I2, proyecto
+No se califican todas las tareas. Se seleccionan cuatro muestras representativas:
 
-El expediente de una pregunta filosófica constituye el proyecto de la primera evaluación y pesa dentro del I2 general del trimestre.
+1. clasificación o pregunta corregida de S01-S02;
+2. problema, tesis y razones de S03;
+3. objeción y revisión de S04;
+4. selección de fuentes, delimitación o revisión del borrador de S05-S07.
 
-### PE1, parcial
+Se valoran la calidad de la producción, la corrección visible y la capacidad de justificar decisiones. La cantidad de intervenciones orales no se utiliza como indicador automático.
 
-UD1 aporta:
+### I2 · Proyecto trimestral · 8 %
 
-- conceptos y características del saber filosófico;
-- reconocimiento del problema y tesis de un texto;
-- relación de la filosofía con otros saberes;
-- argumentación breve sobre su utilidad.
+Se valora mediante cuatro dimensiones:
 
-### PE2, global
-
-UD1 reaparece mediante procedimientos: comentario, formulación de problemas, fuentes, argumentación y revisión.
-
-## 7. Recursos previstos
-
-| ID | Recurso | Función | Formato |
-|---|---|---|---|
-| R01_Preguntas_iniciales | Banco de preguntas heterogéneas | Diagnóstico y clasificación | MD/DOCX/PDF |
-| R01_Texto_apertura | Texto breve sobre la actividad filosófica | Generar problema y comentario inicial | PDF/MD |
-| R01_Ficha_fuentes | Protocolo mínimo de fuente | Preparar 1.1 | MD/DOCX |
-| R01_Expediente | Plantilla del proyecto | Guiar I2 | MD/DOCX |
-| R01_Registro_dialogo | Observación de reconstrucción y objeción | I1 y 4.1 | Tabla editable |
-
-## 8. Riesgos de diseño
-
-| Riesgo | Respuesta |
+| Dimensión | Evidencia esperada |
 |---|---|
-| Convertir la unidad en catálogo de ramas y definiciones | Partir de preguntas y construir el mapa de áreas después |
-| Confundir filosofía con opinión | Exigir razones, objeción y revisión |
-| Hacer una historia completa de la filosofía | Mantener una recensión mínima ligada a problemas |
-| Sobrecargar el proyecto | Limitar extensión y trabajar parte en clase |
-| Calificar participación genérica | Registrar intervenciones argumentativamente relevantes |
+| Problema filosófico | Pregunta clara, relevante y delimitada |
+| Fuentes y perspectivas | Dos fuentes identificadas, pertinentes y utilizadas con función y límites |
+| Elaboración propia | Texto coherente, autónomo y reconociblemente propio |
+| Argumentación y revisión | Tesis, razones, objeción, respuesta y revisión visibles |
+
+### Pruebas escritas
+
+La unidad prepara:
+
+- identificación de problema, tesis y razones;
+- comentario guiado de un texto;
+- distinción entre tipos de preguntas;
+- comparación y aplicación conceptual;
+- formulación de objeciones y revisiones breves.
+
+Los instrumentos escritos integrarán aprendizajes de varias unidades. La UD01 no genera un examen independiente obligatorio.
+
+## 11. Evaluación continua en la unidad
+
+La continuidad se concreta en esta secuencia:
+
+```text
+producción inicial
+→ retroalimentación
+→ corrección
+→ nueva aplicación
+→ revisión final
+```
+
+No significa calificar cada actividad ni repetir todos los contenidos en todas las sesiones. Los procedimientos filosóficos reaparecen sobre producciones cada vez más autónomas, mientras que los contenidos específicos se comprueban con evidencias adecuadas.
+
+## 12. Recursos
+
+| Recurso | Función |
+|---|---|
+| R01 | Banco de preguntas iniciales, proyectable |
+| R02 | Clasificación y tres rasgos |
+| R03 | Problema, tesis y razones |
+| R04 | Objeción y revisión |
+| R05 | Fuentes y perspectivas |
+| R06 | Delimitación del problema |
+| R07 | Taller y revisión entre iguales |
+| R08 | Cierre y balance |
+
+Los recursos son apoyos. No deben convertirse en ocho fichas que se cumplimenten íntegramente de forma automática.
+
+## 13. Atención a las diferencias individuales
+
+Se mantienen los aprendizajes nucleares y se ajustan el acceso, la carga y el modo de producción mediante:
+
+- reducción del número de casos, no de la complejidad central;
+- iniciadores de frase;
+- construcción oral previa a la escritura;
+- modelos parciales, no respuestas completas para copiar;
+- turnos y protocolos visibles;
+- selección docente de fuentes candidatas;
+- dictado por voz o respuesta oral complementaria ante barreras específicas de escritura;
+- entrega escalonada de apartados;
+- ampliación mediante casos fronterizos o nuevas objeciones para quien avance con mayor rapidez.
+
+## 14. Uso de herramientas digitales e inteligencia artificial
+
+Las herramientas digitales pueden utilizarse para localizar y comprobar fuentes, organizar información y revisar aspectos formales.
+
+El alumnado debe conservar la responsabilidad sobre:
+
+- la pregunta;
+- la selección y función de las fuentes;
+- la tesis y las razones;
+- la respuesta a la objeción;
+- el balance final.
+
+Cuando se utilice inteligencia artificial, el alumnado debe explicar el uso realizado, comprobar las referencias y poder defender oralmente las decisiones incorporadas. Ante dudas razonables sobre autoría o comprensión, puede solicitarse una defensa oral breve o una reescritura presencial.
+
+## 15. Recuperación y mejora
+
+Si no se acreditan los aprendizajes prioritarios:
+
+1. se identifican uno o dos aspectos nucleares;
+2. el alumnado revisa solo los apartados afectados;
+3. si la dificultad está en las fuentes, debe identificarlas y explicar su función;
+4. si está en el problema, debe reformular pregunta, problema y tesis;
+5. si falta elaboración propia, puede completar una defensa oral breve;
+6. no se repite todo el expediente cuando ya existe evidencia suficiente en otras dimensiones.
+
+## 16. Contingencia
+
+Si se pierde una sesión:
+
+- S05 y S06 pueden integrarse;
+- el análisis guiado se reduce a dos fuentes;
+- S07 y S08 se mantienen;
+- no se elimina la objeción y revisión de S04;
+- el proyecto no se convierte íntegramente en deberes.
+
+## 17. Conexiones
+
+### Con aprendizajes posteriores
+
+Las operaciones de la UD01 reaparecen durante todo el curso:
+
+- comentario de texto;
+- comparación de teorías;
+- análisis de argumentos;
+- deliberación ética y política;
+- investigación filosófica;
+- proyectos trimestrales;
+- pruebas parciales y globales.
+
+### Con la UD02
+
+La unidad termina con la pregunta:
+
+> ¿Qué debe poseer o aprender un ser para formular preguntas, dar razones y revisar sus respuestas?
+
+Esta cuestión abre la reflexión sobre naturaleza, cultura y condición humana:
+
+> ¿Nacemos humanos o aprendemos a serlo?
+
+## 18. Indicadores para revisar la práctica docente
+
+Tras la aplicación, se registrará:
+
+- si cada sesión permitió al menos 25 minutos de trabajo nuclear;
+- qué distinciones generaron mayor dificultad;
+- si las objeciones afectaron realmente a las tesis;
+- si las fuentes tenían función o eran decorativas;
+- si el proyecto fue viable en dos o tres páginas;
+- si hubo evidencia individual suficiente;
+- qué recursos se utilizaron completos y cuáles solo parcialmente;
+- si fue necesario aplicar la contingencia;
+- qué ajustes deben trasladarse a la UD02 y a la siguiente aplicación.
