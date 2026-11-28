@@ -1,0 +1,22 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "**/*.md"
+    - "!09_Historico/"
+    - "!00_Gestion_programacion/"
+    - "!06_Defensa_oposicion/"
+    - "!**/03_Defensa_oposicion.md"
+    - "!**/UPxx_Puede_razonar_una_maquina/09_Historico/"
+
+website:
+  title: "Programación didáctica · Filosofía 1º Bachillerato"
+  sidebar:
+    style: docked
+    contents: auto
+
+format:
+  html:
+    theme: cosmo
+    toc: true
